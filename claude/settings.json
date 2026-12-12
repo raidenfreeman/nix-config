@@ -48,6 +48,7 @@
     "command": "bash ~/.claude/statusline-command.sh"
   },
   "effortLevel": "high",
+  "autoCompactWindow": 400000,
   "theme": "custom:ayu-dark",
   "agentPushNotifEnabled": true
 }

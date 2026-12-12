@@ -265,6 +265,7 @@
       "Set Local Environment Vars": 0,
       "Shortcut": "",
       "Show Mark Indicators": false,
+      "Show Rich Tab Content": true,
       "Silence Bell": false,
       "Sync Title": false,
       "Tags": [
